@@ -49,16 +49,7 @@ const squadLetters = [
         password: "Pandi thama jeewithe", // Case insensitive
         letter: "Finally the the little princess is turning 17 and getting big ❤️🥹 Im proud of you suddha ❤️😘 Anyways Happy Birthday and enjoy the gifts❤️🥳",
         unlocked: false
-    },
-   {
-        id: ,
-        friendName: "",
-        hint: "",
-        password: "", // Case insensitive
-        letter: "",
-        unlocked: false
-    },
-    
+    },    
 ];
 
 let activeLetterId = null;
