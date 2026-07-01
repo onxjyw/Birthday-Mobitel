@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECURE TERMINAL // AUTH_REQUIRED</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="terminal-container">
+        
+        <header class="terminal-header">
+            <div class="system-status">
+                <span class="pulse-dot"></span>
+                <span id="status-text">SECURE_LINK // ACTIVE</span>
+            </div>
+            <div class="system-node">NODE_ID: 89FB-ALPHAx26</div>
+        </header>
+
+        <section class="console-body">
+            <h1 class="critical-title">⚠️ ACCESS RESTRICTED // LEVEL 4</h1>
+            
+            <div class="typewriter-container">
+                <p id="terminal-text"></p><span class="cursor">█</span>
+            </div>
+        </section>
+
+        <footer class="console-footer">
+            <button id="decrypt-btn" class="cyber-btn" onclick="triggerDecryption()">
+                <span class="btn-text">INITIALIZE DECRYPTION</span>
+                <span class="btn-scan-line"></span>
+            </button>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

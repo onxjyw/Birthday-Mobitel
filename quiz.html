@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRITICAL_ERROR // CHALLENGE_REQUIRED</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="terminal-container" id="quiz-container">
+        <header class="terminal-header">
+            <div class="system-status">
+                <span class="pulse-dot" style="background-color: #ff3344; box-shadow: 0 0 8px #ff3344;"></span>
+                <span id="status-text">SECURITY_LOCK // EXPIRED_SESSION</span>
+            </div>
+            <div class="system-node">QUIZ_STABILIZER_v1.0</div>
+        </header>
+
+        <section class="console-body">
+            <h1 class="critical-title" style="color: #ffaa00;">🔒 STAGE 2: IDENTITY CHALLENGE</h1>
+            <p style="color: #8a99ad; margin-bottom: 20px;">You must answer for your past choices before accessing the squad's vault.</p>
+            
+            <!-- Progress Counter -->
+            <div style="font-size: 0.85rem; color: #00f0ff; margin-bottom: 15px;" id="progress-track">
+                QUESTION: 1 / 3
+            </div>
+
+            <!-- The Question Box -->
+            <div class="typewriter-container">
+                <p id="quiz-question" style="font-weight: bold; font-size: 1.1rem; color: #fff;"></p>
+            </div>
+
+            <!-- The Error/Warning Display Panel -->
+            <div id="feedback-panel" style="margin-top: 15px; min-height: 25px; font-size: 0.9rem; font-weight: bold;"></div>
+
+            <!-- Quiz Choices Grid -->
+            <div id="choices-grid" style="display: flex; flex-direction: column; gap: 12px; margin-top: 25px;">
+                <!-- JavaScript will dynamically drop the buttons here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Connect our quiz tracking logic -->
+    <script src="quiz-script.js"></script>
+</body>
+</html>

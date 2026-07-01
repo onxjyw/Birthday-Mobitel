@@ -1,0 +1,351 @@
+/* Core Page Layout */
+body {
+    background-color: #080b10;
+    color: #00f0ff; /* Sharp Cyber Cyan */
+    font-family: 'JetBrains Mono', monospace;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* The Professional Terminal Frame */
+.terminal-container {
+    background-color: #0c1017;
+    border: 1px solid rgba(0, 240, 255, 0.3);
+    border-radius: 4px;
+    width: 100%;
+    max-width: 650px;
+    box-shadow: 0 0 40px rgba(0, 240, 255, 0.05), inset 0 0 20px rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+}
+
+/* 1. System Bar Styling */
+.terminal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background-color: #101520;
+    border-bottom: 1px solid rgba(0, 240, 255, 0.15);
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    color: #8a99ad;
+}
+
+.system-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Pulsing Status Dot */
+.pulse-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #00ff66; /* Green for active link */
+    border-radius: 50%;
+    box-shadow: 0 0 8px #00ff66;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 255, 102, 0.7); }
+    70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(0, 255, 102, 0); }
+    100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 255, 102, 0); }
+}
+
+/* 2. Main Console Styling */
+.console-body {
+    padding: 40px 30px;
+    min-height: 180px;
+}
+
+.critical-title {
+    color: #ff3344; /* Stark warning red */
+    font-size: 1.3rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.typewriter-container {
+    display: inline;
+    line-height: 1.8;
+    color: #d1d9e6;
+    font-size: 0.95rem;
+}
+
+#terminal-text {
+    display: inline;
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+/* Blinking Cursor */
+.cursor {
+    color: #00f0ff;
+    margin-left: 3px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+}
+
+/* 3. Action Unit & Cyber Button Styling */
+.console-footer {
+    padding: 0 30px 40px 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.cyber-btn {
+    position: relative;
+    background: transparent;
+    border: 1px solid #00f0ff;
+    color: #00f0ff;
+    padding: 16px 40px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.cyber-btn:hover {
+    background: rgba(0, 240, 255, 0.08);
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+}
+
+/* Laser Scan Line Effect */
+.btn-scan-line {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(0, 240, 255, 0.2), transparent);
+    transition: none;
+}
+
+.cyber-btn:hover .btn-scan-line {
+    left: 100%;
+    transition: all 0.6s linear;
+}
+/* --- Quiz Specific Additions --- */
+#choices-grid .cyber-btn {
+    text-align: left;
+    padding: 14px 20px;
+    width: 100%;
+    letter-spacing: 0.5px;
+    font-weight: normal;
+    background: rgba(12, 16, 23, 0.7);
+}
+
+#choices-grid .cyber-btn:hover {
+    background: rgba(0, 240, 255, 0.05);
+    border-color: #00f0ff;
+}
+
+/* Red flashing effect for incorrect answers */
+.system-alarm-flash {
+    animation: alarmGlow 0.4s ease-in-out 2;
+}
+
+@keyframes alarmGlow {
+    0%, 100% { border-color: rgba(0, 240, 255, 0.3); box-shadow: none; }
+    50% { border-color: #ff3344; box-shadow: 0 0 20px rgba(255, 51, 68, 0.4); }
+}
+
+/* --- Stage 3 & 4: Bright Celebration Styling --- */
+.celebration-body {
+    background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%); /* Bright pink/coral gradient */
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: block; /* Break out of terminal flex centering */
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    position: relative;
+}
+
+#confetti-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.reveal-container {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.birthday-banner {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    margin-bottom: 40px;
+    animation: bounceIn 1s ease;
+}
+
+.squad-title {
+    background: linear-gradient(45deg, #ff007f, #7f00ff, #00f0ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+.squad-subtitle {
+    color: #4a5568;
+    font-size: 1.2rem;
+    margin: 10px 0 0 0;
+    font-weight: 600;
+}
+
+.vault-section {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.vault-title {
+    color: #fff;
+    font-size: 1.8rem;
+    margin-top: 0;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.vault-subtitle {
+    color: #fff;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+/* Envelopes Layout Grid */
+.envelopes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.envelope-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 3px solid transparent;
+}
+
+.envelope-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.envelope-card.locked {
+    border-color: #ffd700;
+}
+
+.envelope-card.unlocked {
+    border-color: #00ff66;
+    background: #f0fff4;
+}
+
+.env-icon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.env-name {
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.env-status {
+    font-size: 0.8rem;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+/* Popups & Modals */
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(5px);
+    z-index: 10;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-card {
+    background: #fff;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px; right: 20px;
+    background: none; border: none;
+    font-size: 2rem; cursor: pointer; color: #a0aec0;
+}
+
+#vault-password-input {
+    width: 80%; padding: 12px; margin: 15px 0;
+    border: 2px solid #cbd5e0; border-radius: 8px;
+    font-family: inherit; font-size: 1rem; text-align: center;
+}
+
+.unlock-submit-btn {
+    background: #ff758c; color: white; border: none;
+    padding: 12px 30px; border-radius: 8px; font-weight: 600;
+    cursor: pointer; font-family: inherit;
+}
+
+.hint-text { color: #718096; font-style: italic; font-size: 0.9rem; }
+.error-text { color: #e53e3e; font-weight: bold; font-size: 0.9rem; margin-top: 10px; }
+
+.hidden-content { display: none; }
+.scrollable-letter {
+    max-height: 300px; overflow-y: auto;
+    text-align: left; line-height: 1.6;
+    color: #2d3748; white-space: pre-wrap;
+    padding: 10px; border-top: 1px solid #e2e8f0;
+}
+
+@keyframes bounceIn {
+    0% { opacity: 0; transform: scale(0.3); }
+    50% { opacity: 1; transform: scale(1.05); }
+    70% { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}

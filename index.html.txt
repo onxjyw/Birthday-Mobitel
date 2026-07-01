@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TERMINAL: ACCESS RESTRICTED</title>
+    <!-- We link our CSS file here -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- STAGE 1: THE HIGH-SECURITY ENTRY SCREEN -->
+    <div id="stage1" class="screen-container active-screen">
+        <div class="terminal-box">
+            <div class="matrix-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <p>SYSTEM_CORE_ERROR // CODE: 404_BDAY</p>
+            </div>
+            <div class="terminal-content">
+                <h1>⚠️ CRITICAL ACCESS RESTRICTED ⚠️</h1>
+                <p class="glitch-text">Warning: You are attempting to access highly confidential, classified, and deeply embarrassing digital archives belonging to <strong>[Her Name]</strong>.</p>
+                <p>To prevent total database deletion, identity verification is required immediately.</p>
+                
+                <button id="start-auth-btn" class="cyber-btn" onclick="goToStage2()">DECRYPT ARCHIVES</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- STAGE 2: THE HALL OF CRINGE (THE GATEKEEPER QUIZ) -->
+    <div id="stage2" class="screen-container hidden-screen">
+        <div class="quiz-box">
+            <h2>🔒 IDENTITY VERIFICATION STATUS: PENDING</h2>
+            <p class="quiz-subtitle">Answer these questions accurately to prove your identity. Denial will result in lockout.</p>
+            
+            <hr class="divider">
+
+            <!-- Question 1 -->
+            <div class="quiz-question" id="q1">
+                <h3>Question 1: What was your single most questionable life choice or text message sent in 2025?</h3>
+                <div class="options-grid">
+                    <button class="option-btn wrong" onclick="wrongAnswer(this)">A) Answering this question honestly</button>
+                    <button class="option-btn correct" onclick="correctAnswer('q1', 'q2')">B) [Insert Real Cringe Moment Here]</button>
+                    <button class="option-btn wrong" onclick="wrongAnswer(this)">C) Pretending to be mentally stable</button>
+                </div>
+            </div>
+
+            <!-- Question 2 (Hidden by default until Q1 is solved) -->
+            <div class="quiz-question hidden-element" id="q2">
+                <h3>Question 2: Remember that time you did something so embarrassing we still bring it up? Which one was it?</h3>
+                <div class="options-grid">
+                    <button class="option-btn correct" onclick="correctAnswer('q2', 'q3')">A) [Insert Second Real Cringe Moment Here]</button>
+                    <button class="option-btn wrong" onclick="wrongAnswer(this)">B) No, I have amnesia</button>
+                    <button class="option-btn wrong" onclick="wrongAnswer(this)">C) Leaving the squad chat out of pure drama</button>
+                </div>
+            </div>
+
+            <!-- Question 3 (Hidden by default until Q2 is solved) -->
+            <div class="quiz-question hidden-element" id="q3">
+                <h3>Question 3: Final Check. Do you formally accept that you have made questionable fashion, texting, or life decisions?</h3>
+                <div class="options-grid">
+                    <button class="option-btn wrong" onclick="wrongAnswer(this)">No, I am perfect.</button>
+                    <button class="option-btn correct" onclick="revealCelebration()">Yes, please let me in, I surrender.</button>
+                </div>
+            </div>
+
+            <!-- Error message feedback -->
+            <div id="quiz-error" class="error-msg hidden-element">❌ Access Denied! Nice try trying to run from your past. Try again.</div>
+        </div>
+    </div>
+
+    <!-- We link our JS file at the bottom -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 HAPPY BIRTHDAY! 🎉</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="celebration-body">
+
+    <!-- Confetti Canvas Background -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <div class="reveal-container">
+        <!-- Stage 3: The Grand Squad Banner -->
+        <header class="birthday-banner">
+            <h1 class="squad-title">✨ HAPPY BIRTHDAY! ✨</h1>
+            <p class="squad-subtitle">From the Whole Squad! ❤️</p>
+        </header>
+
+        <!-- Stage 4: The Vault of Secrets Grid -->
+        <section class="vault-section">
+            <h2 class="vault-title">🔒 The Vault of Secrets</h2>
+            <p class="vault-subtitle">Each friend locked their letter with an inside joke. Crack the code to read them!</p>
+            
+            <div class="envelopes-grid" id="envelopes-container">
+                <!-- JavaScript drops interactive letter cards here -->
+            </div>
+        </section>
+    </div>
+
+    <!-- The Popup Modal for entering passwords and reading letters -->
+    <div id="letter-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="close-btn" onclick="closeModal()">×</button>
+            <h3 id="modal-friend-name">From Friend</h3>
+            <p id="modal-hint" class="hint-text">Hint: Loading...</p>
+            
+            <div id="password-auth-area">
+                <input type="text" id="vault-password-input" placeholder="Type secret password here..." autocomplete="off">
+                <button class="unlock-submit-btn" onclick="checkVaultPassword()">Unlock Letter</button>
+                <p id="modal-error" class="error-text"></p>
+            </div>
+
+            <div id="letter-content-area" class="hidden-content">
+                <div class="scrollable-letter" id="actual-letter-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="reveal-script.js"></script>
+</body>
+</html>
