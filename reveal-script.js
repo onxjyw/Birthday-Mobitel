@@ -3,12 +3,62 @@
 const squadLetters = [
     {
         id: 0,
+        friendName: "Loku akki",
+        hint: "Oyata danna akka kenek katha karana widiya",
+        password: "Chuti Nangi", // Case insensitive
+        letter: "Happy birthday chuti nangii ♥️ hamadama kiyanawa wage godaaaak adareii .... Mage nngi wage thama kiyanna one nah neh . Wenada wage laga nah 🥺 miss wenawa godaaak .  Family wala aya karana napuru wada ekka oya puduma hodaaaiii hamadama apiwa lasaana karanawaa godaaakk thankuuu e dena adaretaa . Mehema wachanen kiyanna baa thiyena adaree mathak wena wara ananthaii ♥️ e welawta parana tik tok balanawaa . Danata loku akki gawa salli na eth next year weddi aniwaren loku loku gift ekak aran denawaa . Thankuu hamoma mata anam manam kiyaddi mawa trust krata ♥️ AL hodata karala doctor kenek wennam labenna onehh . Dura hitiyata amathaka karanna epaaa ♥️😘 adareiiii godaaakkk . ",
+        unlocked: false
+    },
+    {
+        id: 1,
+        friendName: "Dinaliii",
+        hint: "Maluwekkk",
+        password: "Thora", // Case insensitive
+        letter: "Happy Birthday Thanukiii!!!Many happy returns of the day bro✨️🥳🎂AL bio recs tika dan aath blnna ptn ganin😭🙏",
+        unlocked: false
+    },
+    {
+        id: 2,
+        friendName: "Sethuni",
+        hint: "Size eken loku teddyek",
+        password: "Aryan", // Case insensitive
+        letter: "Many Happy returns of the day Thanukiyoooo🥳🥳🥳May all your dreams come true🍀🍀Good luck podi ekoo☺️☺️Cake deepaannn hodeee🍰🍰🍰 ",
+        unlocked: false
+    },
+    {
+        id: 3,
+        friendName: "Lasen",
+        hint: "Combination of ur little and older brother…",
+        password: "Sasenya", // Case insensitive
+        letter: "To my one and only sister: Having you in my life is the greatest gift I could ever ask for. You know me better than anyone, and I love you more than words can express.Happy birthday nangi❤️",
+        unlocked: false
+    },
+     
+    {
+        id: 4,
         friendName: "Piusha",
         hint: "Nickname eka.",
         password: "uri", // Case insensitive
         letter: "Happy Birthday thanuki duwa 😁 hodt igena gnn mage secret arksha krnna thw thwth haiya labenna one😂😂 Happy Birthday Thanukii!!😁❤️‍🔥❤️‍🔥",
         unlocked: false
-    }
+    },
+    {
+        id: 5,
+        friendName: "Sithmi",
+        hint: "Fav Animal + life😂💀(Gyma gahanna suddha)😂",
+        password: "Pandi thama jeewithe", // Case insensitive
+        letter: "Finally the the little princess is turning 17 and getting big ❤️🥹 Im proud of you suddha ❤️😘 Anyways Happy Birthday and enjoy the gifts❤️🥳",
+        unlocked: false
+    },
+   {
+        id: ,
+        friendName: "",
+        hint: "",
+        password: "", // Case insensitive
+        letter: "",
+        unlocked: false
+    },
+    
 ];
 
 let activeLetterId = null;
